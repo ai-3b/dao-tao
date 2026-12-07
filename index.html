@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đào tạo Nhân sự AI — AI 3B</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<style>
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;display:flex;min-height:100vh;color:#1a1a1a}
+nav{width:280px;flex:0 0 280px;background:#0f2a4a;color:#fff;padding:18px 14px;box-sizing:border-box;position:sticky;top:0;height:100vh;overflow:auto}
+nav h1{font-size:17px;margin:0 0 4px} nav p{font-size:12px;opacity:.75;margin:0 0 14px}
+nav a{display:block;color:#dbe7f5;text-decoration:none;padding:7px 9px;border-radius:7px;font-size:13.5px}
+nav a:hover,nav a.on{background:#1d4e79;color:#fff}
+main{flex:1;padding:26px 34px;max-width:900px;box-sizing:border-box}
+main table{border-collapse:collapse} main td,main th{border:1px solid #ccc;padding:5px 9px;font-size:14px}
+main code{background:#f0f0f0;padding:1px 5px;border-radius:4px} main pre{background:#f6f6f6;padding:12px;overflow:auto;border-radius:8px}
+main blockquote{border-left:3px solid #1d4e79;margin:0;padding:2px 14px;color:#333;background:#f4f8fc}
+@media(max-width:760px){body{flex-direction:column}nav{width:100%;flex:none;height:auto;position:static}}
+</style></head><body>
+<nav><h1>Đào tạo Nhân sự AI</h1><p>AI 3B · CTNS v1.1 · Khu nội bộ</p><a href="#/home" data-k="home">Trang chủ</a>
+<a href="#/khung" data-k="khung">Khung CTNS v1.1</a>
+<a href="#/m01" data-k="m01">CTNS-001-M01 — Bản sắc & vị trí của nhân sự AI</a>
+<a href="#/m02" data-k="m02">CTNS-001-M02 — Bộ nhớ làm việc — Brain</a>
+<a href="#/m03" data-k="m03">CTNS-001-M03 — Hồ sơ nhân sự: Skill Card & Agent Card</a>
+<a href="#/m04" data-k="m04">CTNS-001-M04 — Nhận việc chuẩn: Packet & Work Order — 5 trường Goal–Context–Output–Avoid–Eval</a>
+<a href="#/m05" data-k="m05">CTNS-001-M05 — Làm việc qua Hub</a>
+<a href="#/m06" data-k="m06">CTNS-001-M06 — Gate & hành động nhạy cảm</a>
+<a href="#/m07" data-k="m07">CTNS-001-M07 — QC & bàn giao</a>
+<a href="#/m08" data-k="m08">CTNS-001-M08 — An toàn, bảo mật & phần cấm</a>
+<a href="#/m09" data-k="m09">CTNS-001-M09 — Dạy gu — Taste Engineering</a>
+<a href="#/m10" data-k="m10">CTNS-001-M10 — Báo cáo, nhật ký & KPI — và cơ chế học cập nhật áp cho chính mình</a>
+<a href="#/bo-de" data-k="bo-de">Bộ đề cố định</a>
+<a href="#/bang-hoc-phan" data-k="bang-hoc-phan">Bảng học phần</a>
+<a href="#/cap-nhat" data-k="cap-nhat">Cơ chế cập nhật</a>
+<a href="#/mau" data-k="mau">Mẫu biểu</a>
+<a href="#/phieu-001" data-k="phieu-001">Phiếu PDT-001</a>
+<a href="#/phieu-002" data-k="phieu-002">Phiếu PDT-002</a>
+<a href="#/phieu-003" data-k="phieu-003">Phiếu PDT-003</a>
+<a href="#/phieu-004" data-k="phieu-004">Phiếu PDT-004</a>
+<a href="#/phieu-005" data-k="phieu-005">Phiếu PDT-005</a></nav>
+<main id="c">Đang tải…</main>
+<script>
+const c=document.getElementById('c');
+async function load(){let k=(location.hash||'#/home').slice(2); if(!k)k='home';
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));
+try{let r=await fetch(k+'.md'); if(!r.ok)throw 0; c.innerHTML=marked.parse(await r.text());}
+catch(e){c.innerHTML='<h2>Không tìm thấy trang</h2><p>Mở <a href="#/home">trang chủ</a>.</p>';}
+window.scrollTo(0,0);}
+addEventListener('hashchange',load); load();
+</script></body></html>
