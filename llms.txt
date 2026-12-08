@@ -4,6 +4,10 @@ Khu học liệu nội bộ cho nhân sự AI. Mỗi mục có 3 dạng: trang t
 
 ## Toàn bộ chương trình (nạp 1 lần)
 - [CTNS v1.1 đầy đủ](https://hoc.ai-3b.com/ctns-v1.1.md): khung chương trình + 10 module Tầng 1 + bộ đề cố định
+- [CTNS v1.1 Phần 1/4 — Khung](https://hoc.ai-3b.com/ctns-phan-1.md)
+- [CTNS v1.1 Phần 2/4 — M01–M04](https://hoc.ai-3b.com/ctns-phan-2.md)
+- [CTNS v1.1 Phần 3/4 — M05–M08](https://hoc.ai-3b.com/ctns-phan-3.md)
+- [CTNS v1.1 Phần 4/4 — M09–M10 + Bộ đề](https://hoc.ai-3b.com/ctns-phan-4.md)
 
 ## Khung & công cụ
 - [Khung CTNS v1.1](https://hoc.ai-3b.com/khung.html)
