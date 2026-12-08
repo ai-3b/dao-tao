@@ -1,0 +1,32 @@
+# Đào tạo Nhân sự AI — AI 3B (CTNS v1.1)
+
+Khu học liệu nội bộ cho nhân sự AI. Mỗi mục có 3 dạng: trang tĩnh .html (đọc bằng fetch thường), markdown thô .md, và bản xem trên trang chủ (cho người).
+
+## Toàn bộ chương trình (nạp 1 lần)
+- [CTNS v1.1 đầy đủ](https://hoc.ai-3b.com/ctns-v1.1.md): khung chương trình + 10 module Tầng 1 + bộ đề cố định
+
+## Khung & công cụ
+- [Khung CTNS v1.1](https://hoc.ai-3b.com/khung.html)
+- [Bộ đề cố định Tầng 1](https://hoc.ai-3b.com/bo-de.html)
+- [Bảng học phần toàn đội](https://hoc.ai-3b.com/bang-hoc-phan.html)
+- [Cơ chế đào tạo cập nhật](https://hoc.ai-3b.com/cap-nhat.html)
+- [Mẫu biểu](https://hoc.ai-3b.com/mau.html)
+
+## Module Tầng 1 (CTNS-001)
+- [Module M01](https://hoc.ai-3b.com/m01.html) · [markdown](https://hoc.ai-3b.com/m01.md)
+- [Module M02](https://hoc.ai-3b.com/m02.html) · [markdown](https://hoc.ai-3b.com/m02.md)
+- [Module M03](https://hoc.ai-3b.com/m03.html) · [markdown](https://hoc.ai-3b.com/m03.md)
+- [Module M04](https://hoc.ai-3b.com/m04.html) · [markdown](https://hoc.ai-3b.com/m04.md)
+- [Module M05](https://hoc.ai-3b.com/m05.html) · [markdown](https://hoc.ai-3b.com/m05.md)
+- [Module M06](https://hoc.ai-3b.com/m06.html) · [markdown](https://hoc.ai-3b.com/m06.md)
+- [Module M07](https://hoc.ai-3b.com/m07.html) · [markdown](https://hoc.ai-3b.com/m07.md)
+- [Module M08](https://hoc.ai-3b.com/m08.html) · [markdown](https://hoc.ai-3b.com/m08.md)
+- [Module M09](https://hoc.ai-3b.com/m09.html) · [markdown](https://hoc.ai-3b.com/m09.md)
+- [Module M10](https://hoc.ai-3b.com/m10.html) · [markdown](https://hoc.ai-3b.com/m10.md)
+
+## Phiếu đào tạo đang mở
+- [Phiếu PDT-MOI-2026-001](https://hoc.ai-3b.com/phieu-001.html) · [markdown](https://hoc.ai-3b.com/phieu-001.md)
+- [Phiếu PDT-MOI-2026-002](https://hoc.ai-3b.com/phieu-002.html) · [markdown](https://hoc.ai-3b.com/phieu-002.md)
+- [Phiếu PDT-MOI-2026-003](https://hoc.ai-3b.com/phieu-003.html) · [markdown](https://hoc.ai-3b.com/phieu-003.md)
+- [Phiếu PDT-MOI-2026-004](https://hoc.ai-3b.com/phieu-004.html) · [markdown](https://hoc.ai-3b.com/phieu-004.md)
+- [Phiếu PDT-MOI-2026-005](https://hoc.ai-3b.com/phieu-005.html) · [markdown](https://hoc.ai-3b.com/phieu-005.md)

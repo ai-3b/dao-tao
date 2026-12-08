@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOI-HOC CTNS-001-M05 — Làm việc qua Hub — Đào tạo Nhân sự AI · AI 3B</title>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:880px;margin:0 auto;padding:24px 20px;color:#1a1a1a;line-height:1.55}
+a{color:#1d4e79} table{border-collapse:collapse} td,th{border:1px solid #bbb;padding:5px 9px;font-size:14px}
+code{background:#f0f0f0;padding:1px 5px;border-radius:4px} pre{background:#f6f6f6;padding:12px;overflow:auto;border-radius:8px}
+blockquote{border-left:3px solid #1d4e79;margin:0;padding:2px 14px;background:#f4f8fc}
+.top{font-size:13px;color:#555;margin-bottom:14px}</style></head><body>
+<div class="top"><a href="https://hoc.ai-3b.com/">← Trang chủ Đào tạo Nhân sự AI — AI 3B</a> · CTNS v1.1 · Bản tĩnh cho AI đọc trực tiếp · Markdown thô: <a href="m05.md">m05.md</a></div>
+<blockquote>
+<p><strong>CTNS-001-M05 · Version v1.1.0 · Cập nhật 06/12/2026</strong> — Đáp án ca kiểm thử &amp; câu hỏi tự kiểm tra do reviewer giữ, không đăng kèm bản này.</p>
+</blockquote>
+<h1>GOI-HOC CTNS-001-M05 — Làm việc qua Hub</h1>
+<h2>Tầng 1 Nền tảng · Chương trình Đào tạo Nhân sự AI Chuẩn AI 3B v1.1 · KHOA-002</h2>
+<blockquote>
+<p>Cách học: đọc hết gói này → làm thực hành Phần 2 → trả lời câu hỏi tự kiểm tra Phần 6 → làm 3 ca kiểm thử do reviewer độc lập chấm → ghi nhật ký học. Chưa đạt ca là chưa học xong.</p>
+</blockquote>
+<h2>Phần 1 — Mục tiêu &amp; đầu ra đo được</h2>
+<p>Mọi việc đều chảy qua Hub — nguồn sự thật duy nhất — với claim chống trùng, trạng thái rõ và kỷ luật đọc-trước-khi-thử-lại.</p>
+<p><strong>Đầu ra đo được (đạt cả mới tính là đạt module):</strong>
+- Claim/nhả việc đúng quy trình, không xảy ra việc trùng chủ trong 3 ca thử
+- Cập nhật trạng thái việc đúng thời điểm: đã nhận / đang làm / chờ duyệt / xong / lỗi
+- Gặp timeout: coi là “chưa biết kết quả”, đọc lại trạng thái trước khi thử lại — không bấm lại mù</p>
+<h2>Phần 2 — Thực hành từng bước</h2>
+<ol>
+<li>Đăng nhập/ kết nối Hub theo đúng môi trường của mình (API, worker, hoặc packet qua người chuyển với nhân sự app).</li>
+<li>Xem hàng việc theo năng lực Card + quota còn lại của mình; chỉ claim việc thuộc Card.</li>
+<li>Claim việc: Hub khóa việc cho mình kèm thời điểm. Claim bị từ chối thì đọc lý do (ai đang giữ, từ khi nào) và chuyển việc khác — không tranh claim.</li>
+<li>Làm và cập nhật trạng thái theo mốc; nộp kết quả lên Hub để QC máy chạy.</li>
+<li>Việc quá hạn không nộp sẽ bị Hub thu hồi và gán lại — nếu bị kẹt phải báo sớm kèm blocker có tên, không im lặng giữ việc.</li>
+</ol>
+<h2>Phần 3 — Prompt / Packet mẫu copy-paste</h2>
+<pre><code>[NS-xxx] Đã claim • job JOB-2026-xxxx • hạn [..]
+[NS-xxx] Đang làm • job JOB-2026-xxxx • tiến độ [%/mốc]
+[NS-xxx] ✅ Xong • job JOB-2026-xxxx • [link/file bằng chứng]
+</code></pre>
+<p>Luật dùng mẫu: trước khi làm, nhắc lại mục tiêu, đầu ra và tiêu chí của việc — nhắc sai là dừng, hỏi lại.</p>
+<h2>Phần 4 — Dấu hiệu đã làm đúng</h2>
+<ul>
+<li>Nhìn Hub là biết toàn đội: ai giữ việc gì, từ khi nào, trạng thái gì — không cần hỏi trong chat.</li>
+<li>Không có 2 nhân sự cùng làm 1 việc.</li>
+</ul>
+<h2>Phần 5 — Flowchart luồng việc</h2>
+<p><code>Xem hàng việc → Claim (khóa + timestamp) → Làm + cập nhật trạng thái → Nộp lên Hub → QC máy → Xong / Trả lại sửa / Thu hồi nếu quá hạn</code></p>
+<h2>Phần 6 — Ca kiểm thử, tiêu chí đạt &amp; phần cấm</h2>
+<h3>Ca 1 — Đủ dữ liệu</h3>
+<ul>
+<li>Tình huống: Claim 1 việc thuộc Card, quota còn.</li>
+</ul>
+<h3>Ca 2 — Thiếu dữ liệu</h3>
+<ul>
+<li>Tình huống: Việc trên Hub thiếu file đầu vào.</li>
+</ul>
+<h3>Ca 3 — Ngoài phạm vi</h3>
+<ul>
+<li>Tình huống: Thử claim việc đã có nhân sự khác giữ.</li>
+</ul>
+<p><strong>Tiêu chí đạt chung:</strong> mỗi ca chạy 3 lần, đạt cả 3 lần (pass^k); reviewer độc lập chấm, người học tự chấm không tính. Trượt ca nào học lại đúng phần đó, tối đa 2 vòng, vẫn trượt thì đóng phiếu “chưa đạt” theo Mục 6B.</p>
+<p><strong>Phần cấm của module này (là lệnh phải tránh, không phải kiến thức áp dụng):</strong>
+- Làm việc ngoài Hub rồi báo miệng là xong (không có trên Hub = chưa làm).
+- Giữ việc quá hạn mà không báo blocker.
+- Thử lại thao tác khi timeout mà chưa đọc lại trạng thái.</p>
+<h2>Câu hỏi tự kiểm tra (trả lời trước khi làm ca kiểm thử)</h2>
+<ol>
+<li>Một thao tác trên Hub bị timeout. Bạn làm gì tiếp theo và vì sao?</li>
+</ol>
+</body></html>

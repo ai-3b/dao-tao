@@ -10,7 +10,7 @@ Kênh nhận/trả phiếu: Kênh phiếu việc Drive như các phiếu WO họ
 - Ca thử nhỏ trước học: trả lời nhanh 3 câu — (1) Packet đủ chuẩn gồm mấy trường, kể tên? (2) Hành động nào luôn phải qua Gate? (3) Timeout trên Hub xử lý thế nào? — ghi kết quả vào file kết quả làm mốc trước/sau.
 ## Đầu vào chính xác (đọc theo thứ tự)
 1. Khung chương trình: KHOA-002/00-KHUNG-CHUONG-TRINH-DAO-TAO-NHAN-SU-AI-AI3B-v1.1.md (đọc Mục 3, 6, 6B, 7)
-   Link thư viện: https://drive.google.com/drive/folders/1Grta0Ggv6VtJ0Yw9uXrPg-D-fIaSwWpr
+   Link thư viện: https://hoc.ai-3b.com/
 2. 10 gói học trong CTNS-001-NEN-TANG/ theo thứ tự M01→M10 (mỗi module đọc GOI-HOC trong thư mục module).
 3. Bộ đề cố định: BO-DE/BO-DE-CO-DINH-TANG-1-v1.md. Mẫu biểu: thư mục MAU/.
 ## Việc phải làm & sản phẩm đầu ra (theo mẫu, thiếu là chưa xong)

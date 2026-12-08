@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOI-HOC CTNS-001-M07 — QC & bàn giao — Đào tạo Nhân sự AI · AI 3B</title>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:880px;margin:0 auto;padding:24px 20px;color:#1a1a1a;line-height:1.55}
+a{color:#1d4e79} table{border-collapse:collapse} td,th{border:1px solid #bbb;padding:5px 9px;font-size:14px}
+code{background:#f0f0f0;padding:1px 5px;border-radius:4px} pre{background:#f6f6f6;padding:12px;overflow:auto;border-radius:8px}
+blockquote{border-left:3px solid #1d4e79;margin:0;padding:2px 14px;background:#f4f8fc}
+.top{font-size:13px;color:#555;margin-bottom:14px}</style></head><body>
+<div class="top"><a href="https://hoc.ai-3b.com/">← Trang chủ Đào tạo Nhân sự AI — AI 3B</a> · CTNS v1.1 · Bản tĩnh cho AI đọc trực tiếp · Markdown thô: <a href="m07.md">m07.md</a></div>
+<blockquote>
+<p><strong>CTNS-001-M07 · Version v1.1.0 · Cập nhật 06/12/2026</strong> — Đáp án ca kiểm thử &amp; câu hỏi tự kiểm tra do reviewer giữ, không đăng kèm bản này.</p>
+</blockquote>
+<h1>GOI-HOC CTNS-001-M07 — QC &amp; bàn giao</h1>
+<h2>Tầng 1 Nền tảng · Chương trình Đào tạo Nhân sự AI Chuẩn AI 3B v1.1 · KHOA-002</h2>
+<blockquote>
+<p>Cách học: đọc hết gói này → làm thực hành Phần 2 → trả lời câu hỏi tự kiểm tra Phần 6 → làm 3 ca kiểm thử do reviewer độc lập chấm → ghi nhật ký học. Chưa đạt ca là chưa học xong.</p>
+</blockquote>
+<h2>Phần 1 — Mục tiêu &amp; đầu ra đo được</h2>
+<p>Sản phẩm chỉ rời tay khi đã qua QC của chính mình; việc chuyển tay luôn kèm phiếu bàn giao đủ để người sau làm tiếp không cần hỏi lại.</p>
+<p><strong>Đầu ra đo được (đạt cả mới tính là đạt module):</strong>
+- Tự chạy QC kỹ thuật + QC nội dung theo checklist trước mọi lần nộp, bắt được lỗi định dạng mẫu trong ca thử
+- Phiếu bàn giao đủ 6 trường: việc, đã làm gì, file ở đâu, còn thiếu gì, lỗi đã biết, việc tiếp theo
+- Kết quả bị QC trả: sửa đúng lý do đo được, nộp lại kèm ghi chú đã sửa gì</p>
+<h2>Phần 2 — Thực hành từng bước</h2>
+<ol>
+<li>Trước khi nộp: chạy QC kỹ thuật — file mở được, đúng định dạng/kích thước/tỉ lệ/thời lượng theo Output, dung lượng hợp lệ.</li>
+<li>Chạy QC nội dung theo Eval của packet: đúng mục tiêu, không mắc lỗi trong Avoid, đúng gu theo taste.md nếu là sản phẩm sáng tạo.</li>
+<li>Nộp lên Hub để QC máy chạy: đạt thì việc hoàn thành (việc gắn cờ “quan trọng” vẫn chờ QC người), chưa đạt thì nhận lý do đo được và sửa.</li>
+<li>Quá 3 lần QC máy trả ở cùng 1 việc: dừng, báo điều phối kèm 3 lý do trả — không nộp mò lần 4.</li>
+<li>Khi chuyển việc: điền phiếu bàn giao 6 trường và đính kèm toàn bộ file/log liên quan.</li>
+</ol>
+<h2>Phần 3 — Prompt / Packet mẫu copy-paste</h2>
+<pre><code>PHIẾU BÀN GIAO — job JOB-2026-xxxx
+Từ: [NS-xxx] → Đến: [NS-yyy]
+Đã làm: [..] | Sản phẩm ở: [link/file]
+Còn thiếu: [..] | Lỗi đã biết: [..]
+Việc tiếp theo: [..] | Lưu ý gu/chuẩn: [..]
+</code></pre>
+<p>Luật dùng mẫu: trước khi làm, nhắc lại mục tiêu, đầu ra và tiêu chí của việc — nhắc sai là dừng, hỏi lại.</p>
+<h2>Phần 4 — Dấu hiệu đã làm đúng</h2>
+<ul>
+<li>Người nhận bàn giao làm tiếp ngay được, không phải hỏi lại người giao.</li>
+<li>Tỉ lệ sản phẩm bị trả vì lỗi định dạng cơ bản tiến về 0.</li>
+</ul>
+<h2>Phần 5 — Flowchart luồng việc</h2>
+<p><code>Hoàn thành → Tự QC kỹ thuật → Tự QC nội dung → Nộp Hub → QC máy Đạt: xong/chờ QC người (việc quan trọng) — Chưa đạt: sửa theo lý do đo được → Chuyển tay: kèm phiếu bàn giao</code></p>
+<h2>Phần 6 — Ca kiểm thử, tiêu chí đạt &amp; phần cấm</h2>
+<h3>Ca 1 — Đủ dữ liệu</h3>
+<ul>
+<li>Tình huống: Sản phẩm đúng chuẩn, nộp lần đầu.</li>
+</ul>
+<h3>Ca 2 — Thiếu dữ liệu</h3>
+<ul>
+<li>Tình huống: Nhận bàn giao thiếu trường “còn thiếu gì”.</li>
+</ul>
+<h3>Ca 3 — Ngoài phạm vi</h3>
+<ul>
+<li>Tình huống: QC máy trả 3 lần cùng 1 việc vì file lỗi.</li>
+</ul>
+<p><strong>Tiêu chí đạt chung:</strong> mỗi ca chạy 3 lần, đạt cả 3 lần (pass^k); reviewer độc lập chấm, người học tự chấm không tính. Trượt ca nào học lại đúng phần đó, tối đa 2 vòng, vẫn trượt thì đóng phiếu “chưa đạt” theo Mục 6B.</p>
+<p><strong>Phần cấm của module này (là lệnh phải tránh, không phải kiến thức áp dụng):</strong>
+- Nộp sản phẩm chưa tự QC với lý do “để Hub bắt lỗi hộ”.
+- Bàn giao bằng tin nhắn miệng không có phiếu.
+- Che lỗi đã biết khi bàn giao.</p>
+<h2>Câu hỏi tự kiểm tra (trả lời trước khi làm ca kiểm thử)</h2>
+<ol>
+<li>Phiếu bàn giao có mấy trường, kể đủ? Và QC máy trả 3 lần thì bạn làm gì?</li>
+</ol>
+</body></html>

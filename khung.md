@@ -3,7 +3,7 @@
 
 **Đơn vị chủ quản:** AI 3B (thương hiệu chính) — nhánh đào tạo: AI 3B Edu (nhánh nhỏ, vận hành khóa học & chứng nhận)
 **Kho lưu trữ chuẩn:** Thư viện Học liệu AI trên Drive — `THU-VIEN-HOC-LIEU-AI` (public theo link)
-Link: https://drive.google.com/drive/folders/1ugNyo0-81nQUcuLMcx03Fk7afvS-GuaQ
+Link: https://hoc.ai-3b.com/
 **Ngày lập v1.0:** 27/11/2026 — **Ngày nâng v1.1:** 06/12/2026, theo lệnh anh James Pham “Nâng khung đầy đủ hết”
 **Trạng thái:** ĐÃ ĐƯỢC ANH JAMES DUYỆT CỔNG 0 ngày 06/12/2026 (“Duyet”) — Cổng 1 đang triển khai
 

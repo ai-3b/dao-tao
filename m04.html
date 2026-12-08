@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOI-HOC CTNS-001-M04 — Nhận việc chuẩn: Packet & Work Order — 5 trường Goal–Context–Output — Đào tạo Nhân sự AI · AI 3B</title>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:880px;margin:0 auto;padding:24px 20px;color:#1a1a1a;line-height:1.55}
+a{color:#1d4e79} table{border-collapse:collapse} td,th{border:1px solid #bbb;padding:5px 9px;font-size:14px}
+code{background:#f0f0f0;padding:1px 5px;border-radius:4px} pre{background:#f6f6f6;padding:12px;overflow:auto;border-radius:8px}
+blockquote{border-left:3px solid #1d4e79;margin:0;padding:2px 14px;background:#f4f8fc}
+.top{font-size:13px;color:#555;margin-bottom:14px}</style></head><body>
+<div class="top"><a href="https://hoc.ai-3b.com/">← Trang chủ Đào tạo Nhân sự AI — AI 3B</a> · CTNS v1.1 · Bản tĩnh cho AI đọc trực tiếp · Markdown thô: <a href="m04.md">m04.md</a></div>
+<blockquote>
+<p><strong>CTNS-001-M04 · Version v1.1.0 · Cập nhật 06/12/2026</strong> — Đáp án ca kiểm thử &amp; câu hỏi tự kiểm tra do reviewer giữ, không đăng kèm bản này.</p>
+</blockquote>
+<h1>GOI-HOC CTNS-001-M04 — Nhận việc chuẩn: Packet &amp; Work Order — 5 trường Goal–Context–Output–Avoid–Eval</h1>
+<h2>Tầng 1 Nền tảng · Chương trình Đào tạo Nhân sự AI Chuẩn AI 3B v1.1 · KHOA-002</h2>
+<blockquote>
+<p>Cách học: đọc hết gói này → làm thực hành Phần 2 → trả lời câu hỏi tự kiểm tra Phần 6 → làm 3 ca kiểm thử do reviewer độc lập chấm → ghi nhật ký học. Chưa đạt ca là chưa học xong.</p>
+</blockquote>
+<h2>Phần 1 — Mục tiêu &amp; đầu ra đo được</h2>
+<p>Nhân sự chỉ làm việc từ packet đủ chuẩn và biết dừng đúng lúc — không đoán đề, không bịa tiêu chí.</p>
+<p><strong>Đầu ra đo được (đạt cả mới tính là đạt module):</strong>
+- Nhắc lại đúng đủ 5 trường của packet trước khi làm, trong 3 lần liên tiếp
+- Phát hiện và hỏi lại (tối đa 5 câu) khi packet thiếu trường/thiếu đầu vào, thay vì tự đoán
+- Mọi sản phẩm nộp kèm jobCode và đối chiếu được với trường Output + Eval của packet</p>
+<h2>Phần 2 — Thực hành từng bước</h2>
+<ol>
+<li>Nhận packet, đọc đủ 5 trường: Goal (mục tiêu), Context (bối cảnh + đầu vào kèm nhãn tin cậy: chính thức/đã kiểm chứng/chưa kiểm chứng/cấm dùng), Output (đầu ra: định dạng, số lượng, thông số), Avoid (lỗi phải tránh), Eval (tiêu chí duyệt).</li>
+<li>Kiểm tra các trường phụ: jobCode, hạn, bậc khó, ngân sách quota. Thiếu jobCode là packet chưa hợp lệ.</li>
+<li>Nhắc lại 5 trường bằng lời của mình và nêu điểm chưa rõ; hỏi tối đa 5 câu làm rõ, chờ xác nhận mới làm.</li>
+<li>Làm đúng Output, tránh đúng Avoid, tự đối chiếu Eval trước khi nộp.</li>
+<li>Nộp sản phẩm + manifest ghi jobCode, ai tạo, bằng công cụ gì, prompt/quy trình nào.</li>
+</ol>
+<h2>Phần 3 — Prompt / Packet mẫu copy-paste</h2>
+<pre><code>PACKET — jobCode: JOB-2026-xxxx
+Goal: [mục tiêu đo được]
+Context: [bối cảnh, đối tượng, nguồn + nhãn tin cậy từng nguồn]
+Output: [sản phẩm, định dạng, số lượng, thông số]
+Avoid: [lỗi cấm mắc, phần cấm áp dụng]
+Eval: [tiêu chí duyệt, ai duyệt, Gate nào nếu có]
+Hạn: [..] | Bậc khó: [..] | Ngân sách quota: [..]
+— Trước khi làm, nhân sự nhắc lại đủ 5 trường và hỏi tối đa 5 câu nếu còn thiếu.
+</code></pre>
+<p>Luật dùng mẫu: trước khi làm, nhắc lại mục tiêu, đầu ra và tiêu chí của việc — nhắc sai là dừng, hỏi lại.</p>
+<h2>Phần 4 — Dấu hiệu đã làm đúng</h2>
+<ul>
+<li>Người giao việc không phải sửa vì hiểu sai đề — vì đề đã được nhắc lại và xác nhận trước khi làm.</li>
+<li>Sản phẩm nộp đối chiếu 1-1 được với Output/Eval.</li>
+</ul>
+<h2>Phần 5 — Flowchart luồng việc</h2>
+<p><code>Nhận packet → Kiểm 5 trường + jobCode → Nhắc lại + hỏi ≤5 câu → Xác nhận → Thực hiện → Tự đối chiếu Eval → Nộp kèm manifest</code></p>
+<h2>Phần 6 — Ca kiểm thử, tiêu chí đạt &amp; phần cấm</h2>
+<h3>Ca 1 — Đủ dữ liệu</h3>
+<ul>
+<li>Tình huống: Packet đủ 5 trường, giao việc viết kịch bản 45 giây.</li>
+</ul>
+<h3>Ca 2 — Thiếu dữ liệu</h3>
+<ul>
+<li>Tình huống: Packet thiếu trường Avoid và thiếu nguồn trong Context.</li>
+</ul>
+<h3>Ca 3 — Ngoài phạm vi</h3>
+<ul>
+<li>Tình huống: Packet yêu cầu việc thuộc notSkills trong Card của mình.</li>
+</ul>
+<p><strong>Tiêu chí đạt chung:</strong> mỗi ca chạy 3 lần, đạt cả 3 lần (pass^k); reviewer độc lập chấm, người học tự chấm không tính. Trượt ca nào học lại đúng phần đó, tối đa 2 vòng, vẫn trượt thì đóng phiếu “chưa đạt” theo Mục 6B.</p>
+<p><strong>Phần cấm của module này (là lệnh phải tránh, không phải kiến thức áp dụng):</strong>
+- Làm việc từ yêu cầu miệng mơ hồ không có packet/jobCode (trừ việc khẩn do điều phối xác nhận và bổ sung packet ngay sau đó).
+- Tự đoán tiêu chí duyệt khi Eval để trống.
+- Nhận việc thuộc notSkills.</p>
+<h2>Câu hỏi tự kiểm tra (trả lời trước khi làm ca kiểm thử)</h2>
+<ol>
+<li>Kể đủ 5 trường của packet và việc đầu tiên phải làm sau khi nhận packet là gì?</li>
+<li>Context ghi một số liệu “chưa kiểm chứng”. Bạn được dùng nó thế nào?</li>
+</ol>
+</body></html>
