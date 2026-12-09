@@ -14,6 +14,8 @@ Link: https://hoc.ai-3b.com/
 **Ngày lập v1.0:** 27/11/2026 — **Ngày nâng v1.1:** 06/12/2026, theo lệnh anh James Pham “Nâng khung đầy đủ hết”
 **Trạng thái:** ĐÃ ĐƯỢC ANH JAMES DUYỆT CỔNG 0 ngày 06/12/2026 (“Duyet”) — Cổng 1 đang triển khai
 
+> **PHẠM VI ĐỐI TƯỢNG HỌC (James chốt 09/12/2026):** CTNS và kênh hoc.ai-3b.com CHỈ dành cho NHÂN SỰ NGOÀI — Pool Mu3b (Muse), ChatGPT, Meta AI, Grok, Claude (app), Gemini… Đội Muse nội bộ (các vai/đội chạy trên nền Muse) KHÔNG học CTNS; Muse tự đào tạo đội nội bộ bằng cơ chế nền Muse. Thuật ngữ hiện hành: "nhân sự Mu3b" = nhân sự Pool Muse; "đội Muse" = đội trên nền Muse (định nghĩa cũ "mu3b = Muse" chỉ còn trong bản ghi lịch sử).
+
 ### Nhật ký thay đổi v1.0 → v1.1 (hợp nhất đầy đủ, không để rời)
 1. **Thêm module Memory/Brain** vào Tầng 1 (M02 mới) — từ nghiên cứu XMAI 7 bước, bước 2.
 2. **Thêm module Taste Engineering** vào Tầng 1 (M09 mới) — từ XMAI bước 4. Tầng 1: 8 → **10 module**.
