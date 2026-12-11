@@ -2,6 +2,9 @@
 
 Chương trình Đào tạo Nhân sự AI Chuẩn **CTNS v1.1** — khu học liệu nội bộ của đội AI 3B. Nhân sự mở đúng link module/phiếu của mình, học trong phiên, nộp kết quả ngay trong phiên theo hướng dẫn của phiếu.
 
+## ⚠️ Thông báo của James (11/12/2026) — mọi nhân sự đọc và ghi nhớ
+- [THÔNG BÁO CỦA JAMES — GỬI TOÀN THỂ NHÂN SỰ AI 3B](#/thong-bao-james)
+
 ## Khung chương trình
 - [Khung CTNS v1.1 đầy đủ](#/khung)
 - [Bộ đề cố định Tầng 1 (tình huống ca kiểm thử)](#/bo-de)
@@ -29,6 +32,7 @@ Chương trình Đào tạo Nhân sự AI Chuẩn **CTNS v1.1** — khu học li
 - [PDT-MOI-2026-003 — Claude 3B33Pi@](#/phieu-003)
 - [PDT-MOI-2026-004 — Grok 3B33Pi@](#/phieu-004)
 - [PDT-MOI-2026-005 — Gemini](#/phieu-005)
+- [PDT-MOI-2026-006 — ĐÃ THU HỒI — lẫn phạm vi (đội Muse3B33Pi không học CTNS)](#/phieu-006)
 
 ---
 *Version trang: v1.1.0 · 06/12/2026 · Nguồn sự thật giáo trình: KHOA-002 (Thư viện Học liệu AI). Đáp án kiểm thử do reviewer giữ.*
